@@ -57,6 +57,10 @@ The server config file is created at `config/create_big_cannons_security_breach-
 - `material_resistance` - explosion resistance for each material group and fallback.
 - `overrides` - `customBlockHp` (`modid:block=hp`) and `blacklistedBlocks`.
 
+## AI Usage Disclosure
+
+The codebase for Create Big Cannons: Security Breach has been primarily developed and debugged using Large Language Models (LLMs), with human direction guiding the design, feature scope, and in-game testing. This note is included for transparency with players, modpack authors, and addon developers — if you run into bugs, edge cases, or compatibility issues, feedback and bug reports are always welcome.
+
 ## License
 
 Apache 2.0.
